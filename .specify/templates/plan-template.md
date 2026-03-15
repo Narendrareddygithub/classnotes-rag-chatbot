@@ -31,7 +31,13 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [ ] Zero-Cost Cloud: Architecture relies exclusively on free-tier, non-local cloud services.
+- [ ] RAG & GenAI Core: Uses Gemini 2.5 Flash, Gemini Embedding 2, and Pinecone.
+- [ ] Role Segregation: Explicit separation between Teacher ingestion and Student retrieval flows.
+- [ ] Premium UI/UX: Design includes dynamic micro-animations, modern aesthetics, and feels state-of-the-art.
+- [ ] Mock Authentication: System uses a simple mock role selection instead of complex auth.
+- [ ] Serverless & Stateless: Application design supports scale-to-zero serverless deployments.
+- [ ] Simplicity & Clarity: Solution avoids over-engineering and focuses on the POC goal.
 
 ## Project Structure
 

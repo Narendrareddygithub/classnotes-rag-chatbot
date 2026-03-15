@@ -84,11 +84,12 @@
 
 ### Functional Requirements
 
-- **FR-001**: System MUST [specific capability, e.g., "allow users to create accounts"]
-- **FR-002**: System MUST [specific capability, e.g., "validate email addresses"]  
-- **FR-003**: Users MUST be able to [key interaction, e.g., "reset their password"]
-- **FR-004**: System MUST [data requirement, e.g., "persist user preferences"]
-- **FR-005**: System MUST [behavior, e.g., "log all security events"]
+- **FR-001**: System MUST implement a mock login allowing users to explicitly select their role (Student or Teacher) without actual credentials.
+- **FR-002**: System MUST adhere to strict role segregation between Teachers and Students based on the mock login role.
+- **FR-003**: System MUST NOT rely on local/paid infrastructure for any critical path.
+- **FR-004**: System MUST process Teacher notes via Gemini Embedding 2 into Pinecone when notes are 'Released'.
+- **FR-005**: System MUST serve Student queries using Pinecone similarity search and Gemini 2.5 Flash.
+- **FR-006**: System MUST incorporate high-quality, modern UI/UX with smooth micro-animations on all interactive elements.
 
 *Example of marking unclear requirements:*
 

@@ -62,10 +62,10 @@ description: "Task list template for feature implementation"
 
 Examples of foundational tasks (adjust based on your project):
 
-- [ ] T004 Setup database schema and migrations framework
-- [ ] T005 [P] Implement authentication/authorization framework
-- [ ] T006 [P] Setup API routing and middleware structure
-- [ ] T007 Create base models/entities that all stories depend on
+- [ ] T004 Setup basic mock login module (Teacher/Student selection)
+- [ ] T005 [P] Setup modern UI framework (e.g., Framer Motion / Tailwind with custom rich configurations)
+- [ ] T006 [P] Setup API routing and middleware structure (serverless-ready)
+- [ ] T007 Create base components that enforce premium design aesthetics (gradients, glassmorphism)
 - [ ] T008 Configure error handling and logging infrastructure
 - [ ] T009 Setup environment configuration management
 
@@ -91,9 +91,9 @@ Examples of foundational tasks (adjust based on your project):
 - [ ] T012 [P] [US1] Create [Entity1] model in src/models/[entity1].py
 - [ ] T013 [P] [US1] Create [Entity2] model in src/models/[entity2].py
 - [ ] T014 [US1] Implement [Service] in src/services/[service].py (depends on T012, T013)
-- [ ] T015 [US1] Implement [endpoint/feature] in src/[location]/[file].py
-- [ ] T016 [US1] Add validation and error handling
-- [ ] T017 [US1] Add logging for user story 1 operations
+- [ ] T015 [US1] Implement [endpoint/feature] as a stateless serverless function in src/[location]/[file].py
+- [ ] T016 [US1] Add role segregation validation (Teacher vs Student)
+- [ ] T017 [US1] Integrate Gemini/Pinecone SDK using free-tier compatible API patterns
 
 **Checkpoint**: At this point, User Story 1 should be fully functional and testable independently
 
